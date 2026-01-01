@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Hi, I'm Your Name!</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body { font-family: system-ui, sans-serif; margin:0; background:#0b0e14; color:white; }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px; }
+      .btn { display:inline-block; background:#2563eb; color:white; padding:10px 16px; border-radius:8px; text-decoration:none; }
+      .card { background: rgba(255,255,255,0.06); padding:16px; border-radius:12px; margin:12px 0; }
+      a { color:#93c5fd; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Hi, I'm Your Name 👋</h1>
+      <p>I like to build cool things and share them here!</p>
+
+      <h2>Projects</h2>
+      <div class="card">🧩 Project 1 — A thing I made.</div>
+      <div class="card">🎮 Project 2 — Another fun thing.</div>
+
+      <p><a class="btn" href="mailto:you@example.com">Contact Me</a></p>
+      <p style="opacity:.7">© <span id="y"></span> Your Name</p>
+    </div>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </body>
+</html>
